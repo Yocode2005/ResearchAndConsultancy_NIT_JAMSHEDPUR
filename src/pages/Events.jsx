@@ -4,7 +4,7 @@ import Navbar from '@/components/Navbar/Navbar';
 
 function EventCard({ sl_no, department, event, concerned_person, duration, status = "Active" }) {
   return (
-    <div className="bg-white rounded-2xl shadow-md border border-blue-100 p-6 hover:shadow-lg hover:scale-105 transition-transform duration-300 flex flex-col gap-3 min-w-[300px]">
+    <div className="bg-white rounded-2xl shadow-md border border-blue-100 p-6 hover:shadow-lg hover:scale-105 transition-transform duration-300 flex flex-col gap-3 min-w-[280px]">
       <div className="flex justify-between items-center mb-3">
         <span className="bg-blue-50 text-blue-800 text-xs font-semibold uppercase px-3 py-1 rounded-full tracking-wide">
           {department || "Other"}
@@ -42,14 +42,14 @@ export default function Events() {
   const allEvents = [...eventsData.Sheet];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#FAF3E5] via-white to-[#F8F8F8]">
+    <div className="min-h-screen bg-gradient-to-br from-[#FAF3E5] via-white to-[#F8F8F8] overflow-x-hidden">
       {/* Fixed Navbar */}
-      <div className="fixed top-0 left-0 w-full z-50">
+      <div className="fixed top-0 left-0 w-full max-w-full z-50">
         <Navbar />
       </div>
 
       {/* Header Banner */}
-      <header className="bg-gradient-to-r  from-blue-600 to-orange-500 text-white p-6 shadow-lg mt-[175px]">
+      <header className="bg-gradient-to-r from-blue-600 to-orange-500 text-white p-6 shadow-lg mt-[175px]">
         <h1 className="text-4xl font-extrabold text-white text-center tracking-tight drop-shadow-lg">
           Upcoming Workshops & Conferences
         </h1>
